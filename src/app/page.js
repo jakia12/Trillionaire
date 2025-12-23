@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main>
+      <main style={{ paddingTop: "80px" }}>
         <NetWorth />
         <About />
         <Tokenomics />

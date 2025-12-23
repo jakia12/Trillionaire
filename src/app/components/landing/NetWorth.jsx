@@ -52,6 +52,13 @@ export default function NetWorth() {
   return (
     <section id="home" className={styles.hero}>
       <div className={styles.heroContainer}>
+        {/* Headline */}
+        <h1 className={styles.headline}>
+          Elon Musk is closer to becoming the first trillionaire in history as
+          he marks a significant milestone
+        </h1>
+
+        {/* Profile Card */}
         <div className={styles.profileCard}>
           {/* Left Side - Profile Info */}
           <div className={styles.leftSection}>
@@ -65,11 +72,15 @@ export default function NetWorth() {
 
             <div className={styles.netWorthSection}>
               <div className={styles.netWorthLabel}>Real Time Net Worth</div>
-              <div className={styles.netWorthValue}>{formatMoney(billionaire.worth)}</div>
+              <div className={styles.netWorthValue}>
+                {formatMoney(billionaire.worth)}
+              </div>
               <div className={styles.netWorthChange}>
                 <span className={styles.changeIcon}>▲</span>
                 <span className={styles.changeAmount}>$0.4B (1.12%)</span>
-                <span className={styles.changeDate}>as of {new Date().toLocaleDateString()}</span>
+                <span className={styles.changeDate}>
+                  as of {new Date().toLocaleDateString()}
+                </span>
               </div>
             </div>
 
@@ -93,6 +104,15 @@ export default function NetWorth() {
               className={styles.profilePhoto}
             />
           </div>
+        </div>
+
+        {/* Bottom Image */}
+        <div className={styles.bottomImage}>
+          <img
+            src="/who.jpg"
+            alt="Additional content"
+            className={styles.bottomImagePhoto}
+          />
         </div>
       </div>
     </section>
