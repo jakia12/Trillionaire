@@ -6,7 +6,8 @@ export default function Tokenomics() {
       <div className={styles.container}>
         <h2 className={styles.sectionTitle}>Tokenomics</h2>
         <p className={styles.sectionSubtitle}>
-          Transparent and sustainable token distribution designed for long-term growth
+          Transparent and sustainable token distribution designed for long-term
+          growth
         </p>
 
         <div className={styles.grid}>
@@ -19,16 +20,16 @@ export default function Tokenomics() {
 
           <div className={styles.card}>
             <div className={styles.cardHeader}>
-              <span className={styles.cardLabel}>Ticker Symbol</span>
+              <span className={styles.cardLabel}>Ticker </span>
             </div>
-            <div className={styles.cardValue}>$TRILLION</div>
+            <div className={styles.cardValue}>$ELON</div>
           </div>
 
           <div className={styles.card}>
             <div className={styles.cardHeader}>
               <span className={styles.cardLabel}>Total Supply</span>
             </div>
-            <div className={styles.cardValue}>1 Billion</div>
+            <div className={styles.cardValue}>1 Trillion</div>
           </div>
 
           <div className={styles.card}>
