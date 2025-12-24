@@ -37,6 +37,14 @@ export default function Roadmap() {
       percentage: "0.020%",
       description: "Industry leadership and sustained growth",
     },
+    {
+      phase: "Phase 6",
+      title: "Supremacy",
+      marketCap: "$225M",
+      percentage: "0.030%",
+      description:
+        "Ecosystem maturity, institutional adoption, and long-term dominance",
+    },
   ];
 
   return (
@@ -57,9 +65,9 @@ export default function Roadmap() {
                   {milestone.percentage}
                 </span>
               </div>
-              <h3 className={styles.milestoneTitle}>{milestone.title}</h3>
+              {/* <h3 className={styles.milestoneTitle}>{milestone.title}</h3> */}
               <div className={styles.marketCap}>{milestone.marketCap}</div>
-              <p className={styles.description}>{milestone.description}</p>
+              {/* <p className={styles.description}>{milestone.description}</p> */}
             </div>
           ))}
         </div>
